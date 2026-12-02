@@ -1,4 +1,23 @@
-# Aventura Fracțiilor
+# Aventura Fracțiilor - GitHub Pages
 
-Aplicație web interactivă de matematică pentru elevi de clasa a V-a despre fracții: joc cu alegere de personaje, niveluri pe teme, exerciții adaptive de dificultăți diferite, mod profesor protejat prin parolă, introducere prin tastatură și controale cu săgeți, pagină de sinteză și opțiune de descărcare.
-    
+Acest dosar este pregătit pentru publicare ca site static.
+
+## Pașii exacți în GitHub
+
+1. Creați un depozit nou pe GitHub, de exemplu `aventura-fractiilor`.
+2. Descărcați și **dezarhivați** pachetul primit.
+3. Încărcați în depozit toate fișierele și dosarul `assets` din dosarul dezarhivat. Fișierul `index.html` trebuie să fie la rădăcina depozitului, nu într-un subdosar.
+4. În depozit, accesați **Settings → Pages**.
+5. La **Build and deployment**, selectați **Deploy from a branch**.
+6. Selectați ramura `main` și dosarul `/(root)`, apoi apăsați **Save**.
+7. După publicare, GitHub afișează adresa aplicației. Deschideți acea adresă într-o filă nouă pentru verificare.
+
+## Pentru Google Sites
+
+În Google Sites: **Inserare → Încorporați → După adresă URL**, apoi lipiți adresa GitHub Pages obținută la pasul 7.
+
+## Important
+
+Nu încărcați arhiva ZIP direct în GitHub și nu deschideți `index.html` direct din calculator. Aplicația funcționează când fișierele din arhivă sunt dezarhivate și publicate prin GitHub Pages.
+
+Parola pentru regimul profesor este `2026`.
